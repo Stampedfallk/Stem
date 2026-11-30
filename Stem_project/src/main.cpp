@@ -2,6 +2,7 @@
 #include <WiFi.h>
 #include <Wire.h>
 #include <SPI.h>
+#include "secrets.sh"
 
 #define HDC1080_ADDR 0x40
 #define STEMMA_ADDR 0x36

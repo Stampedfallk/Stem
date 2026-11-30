@@ -11,6 +11,9 @@ __pycache__/
 # Logs
 *.log
 
+# WiFi passwords
+Stem_project/include/secrets.h
+
 # OS files
 .DS_Store
 Thumbs.db
